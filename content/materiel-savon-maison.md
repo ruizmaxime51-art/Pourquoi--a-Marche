@@ -189,4 +189,9 @@ Pour la recette du site, la configuration minimale cohérente est :
 Passez ensuite à la recette :
 [Savon surgras maison à l’huile d’olive](/articles/savon-surgras-saponification).
 
+## Les recettes de savon du site
+
+- [Savon surgras à l'huile d'olive](/articles/savon-surgras-saponification)
+- [Savon orange-cannelle olive, coco et karité](/articles/savon-orange-cannelle)
+
 {{references}}

@@ -197,6 +197,13 @@ méthode analytique spécifique{{ref:iso-soap-free-caustic}}.
 </ul>
 </div>
 
+## Où mesurer le pH sur le site
+
+- [Kombucha : un pH de 4,2 ou moins avant de boire](/articles/kombucha-maison)
+- [Sauce piquante fermentée : pH de 4,6 ou moins à chaque lot](/articles/sauce-piquante-fermentee)
+- [Huile ail-romarin : vérifier le trempage acide](/articles/huile-ail-romarin)
+- [Chou rouge et légumes lacto-fermentés](/articles/chou-rouge-lacto-fermente)
+
 {{faq}}
 
 {{references}}

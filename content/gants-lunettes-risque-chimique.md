@@ -226,6 +226,13 @@ chaussures fermées.
 </ul>
 </div>
 
+## Où ces protections sont nécessaires sur le site
+
+- [Savon orange-cannelle : manipulation de soude caustique](/articles/savon-orange-cannelle)
+- [Joints au percarbonate : irritant sévère pour les yeux](/articles/joints-salle-de-bain-percarbonate)
+- [Four aux cristaux de soude](/articles/nettoyer-four)
+- [Découpe des piments forts](/articles/sauce-piquante-fermentee)
+
 {{faq}}
 
 {{references}}

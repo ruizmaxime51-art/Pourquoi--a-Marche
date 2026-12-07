@@ -195,6 +195,14 @@ n’améliore pas une formule simple.
 </div>
 
 
+## Où cette balance sert sur le site
+
+- [Savon orange-cannelle : la soude se pèse au gramme près, idéalement à 0,1 g](/articles/savon-orange-cannelle)
+- [Pain au levain : levain, farine, eau et sel en grammes](/articles/pain-au-levain)
+- [Chou rouge lacto-fermenté : 2,3 % de sel calculés sur le poids du chou](/articles/chou-rouge-lacto-fermente)
+- [Baume pour les mains : quelques grammes de cire suffisent à changer la texture](/articles/baume-mains)
+- [Sels de bain : des proportions simples à reproduire](/articles/sels-de-bain)
+
 {{faq}}
 
 {{references}}

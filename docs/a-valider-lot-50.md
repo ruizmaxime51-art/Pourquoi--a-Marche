@@ -41,7 +41,7 @@ cohérentes avec la chimie et les usages, mais méritent ton contrôle.
 - **Gommage au sucre** : ratio 2:1 d'usage.
 - **Beurre corporel fouetté** : 120/60/10 g ; palier de 15 min à 75 °C contre les grains (pratique courante, non sourcée).
 - **Baume mains** : ratio 1:2:2 d'usage ; candelilla « moitié du poids » à valider.
-- **Savon orange-cannelle** : soude calculée par moi avec des indices NaOH de 0,1355 (olive), 0,184 (coco), 0,128 (karité), surgras 5 % → 139 g. **À recontrôler dans le calculateur avant toute communication.** Eau 300 g (30 % des huiles), huile essentielle 2 %.
+- **Savon orange-cannelle** : soude calculée par moi avec des indices NaOH de 0,1355 (olive), 0,184 (coco), 0,128 (karité), surgras 5 % → 139 g. Recontrôlé le 07/12/2026 avec le calculateur du site (valeurs SAP du Codex) : 138,7 g, cohérent. Eau 300 g (30 % des huiles), huile essentielle 2 %.
 - **Déodorant** : 25/15/20/2 g d'usage ; pH du bicarbonate « ≈ 8 » non sourcé dans la page.
 - **Bain d'avoine** : 80 g par bain (d'usage) ; calcul 0,05 % pour 150 L fait par moi.
 

@@ -269,6 +269,15 @@ sel doivent être pesés selon la méthode de la recette.
 </ul>
 </div>
 
+## Où ces bocaux servent sur le site
+
+- [Choucroute maison](/articles/choucroute-maison)
+- [Chou rouge lacto-fermenté à la pomme](/articles/chou-rouge-lacto-fermente)
+- [Radis noir en saumure](/articles/radis-noir-lacto-fermente)
+- [Chou-fleur fermenté au curcuma](/articles/chou-fleur-lacto-fermente)
+- [Sauce piquante fermentée](/articles/sauce-piquante-fermentee)
+- [Citrons confits au sel](/articles/citrons-confits-sel)
+
 {{faq}}
 
 {{references}}

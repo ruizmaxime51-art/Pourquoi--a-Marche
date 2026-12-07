@@ -8,6 +8,18 @@ import {
   surfaceOptions,
 } from '@/lib/cleaningDecision';
 
+// Recettes concrètes du site, proposées quand la famille de produit convient.
+const examples = {
+  acid: {
+    limescale: { href: '/articles/detartrer-bouilloire', label: 'Exemple : détartrer une bouilloire à l’acide citrique' },
+    'soap-scum': { href: '/articles/nettoyant-vitres', label: 'Exemple : nettoyant vitres au vinaigre et à la fécule' },
+  },
+  alkaline: {
+    grease: { href: '/articles/nettoyer-four', label: 'Exemple : dégraisser le four au bicarbonate' },
+    burnt: { href: '/articles/nettoyer-four', label: 'Exemple : décoller la graisse cuite du four' },
+  },
+};
+
 function ChoiceGrid({ legend, name, options, value, onChange }) {
   return (
     <fieldset className="decision-choice-grid">
@@ -131,6 +143,11 @@ export default function AcidBaseChooser() {
             ))}
           </ol>
           <a href={recommendation.articleHref}>{recommendation.articleLabel} →</a>
+          {surface !== 'textile' && examples[recommendation.family]?.[soil] && (
+            <a href={examples[recommendation.family][soil].href}>
+              {examples[recommendation.family][soil].label} →
+            </a>
+          )}
         </div>
       </section>
 

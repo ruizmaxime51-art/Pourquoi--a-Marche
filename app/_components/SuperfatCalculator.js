@@ -25,6 +25,7 @@ export default function SuperfatCalculator() {
   const [alkali, setAlkali] = useState('naoh');
   const [superfat, setSuperfat] = useState(8);
   const [purity, setPurity] = useState(100);
+  const [concentration, setConcentration] = useState(30);
   const [nextRow, setNextRow] = useState(4);
 
   const result = useMemo(
@@ -55,11 +56,16 @@ export default function SuperfatCalculator() {
     setAlkali('naoh');
     setSuperfat(8);
     setPurity(100);
+    setConcentration(30);
     setNextRow(4);
   }
 
   const alkaliName = alkali === 'naoh' ? 'NaOH' : 'KOH';
   const hasResult = result.breakdown.length > 0;
+  // Eau de la solution : masse de base × (100 − c) / c, c = concentration massique de la solution.
+  const conc = Math.min(45, Math.max(20, Number(concentration) || 30));
+  const water = result.weighedAlkali * (100 - conc) / conc;
+  const batch = result.totalOils + result.weighedAlkali + water;
 
   return (
     <div className="tool-card soap-calculator">
@@ -237,6 +243,27 @@ export default function SuperfatCalculator() {
         </div>
       </div>
 
+      <div className="tool-section">
+        <label className="tool-range-label" htmlFor="lye-concentration">
+          <span>5 · Concentration de la solution de base</span>
+          <strong>{conc} %</strong>
+        </label>
+        <input
+          id="lye-concentration"
+          type="range"
+          min="25"
+          max="40"
+          step="1"
+          value={conc}
+          onChange={(event) => setConcentration(Number(event.target.value))}
+        />
+        <p>
+          Part de la base dans la solution (base ÷ (base + eau)). Plus elle est élevée, moins il y a
+          d’eau à évaporer pendant la cure, mais plus la solution est corrosive et plus la pâte épaissit
+          vite. Les recettes du site utilisent environ 28 à 32 %.
+        </p>
+      </div>
+
       <div className="soap-result" aria-live="polite">
         <div className="soap-result-main">
           <span>Quantité de {alkaliName} solide à peser</span>
@@ -257,6 +284,14 @@ export default function SuperfatCalculator() {
               <div>
                 <span>Base pure après réduction</span>
                 <strong>{grams.format(result.pureAfterDiscount)} g</strong>
+              </div>
+              <div>
+                <span>Eau déminéralisée à {conc} %</span>
+                <strong>{grams.format(water)} g</strong>
+              </div>
+              <div>
+                <span>Masse de pâte avant cure</span>
+                <strong>≈ {decimals.format(batch)} g</strong>
               </div>
               <div>
                 <span>Fourchette liée aux valeurs SAP</span>

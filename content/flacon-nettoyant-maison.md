@@ -264,6 +264,12 @@ lumière. Acheter cinq formats dès le départ ne crée pas de valeur.
 </ul>
 </div>
 
+## Où ces flacons servent sur le site
+
+- [Nettoyant vitres au vinaigre et à la fécule](/articles/nettoyant-vitres)
+- [Solution de cristaux de soude pour le four](/articles/nettoyer-four)
+- [Solution de bicarbonate pour le réfrigérateur](/articles/nettoyer-refrigerateur)
+
 {{faq}}
 
 {{references}}

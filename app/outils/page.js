@@ -26,12 +26,12 @@ export default function ToolsPage() {
           <Link href="/outils/lessive-eau-dure" className="path-card">
             <span>01</span>
             <h3>Lessive au savon et eau dure</h3>
-            <p>Évaluer le risque de dépôt selon la dureté de l'eau, la température et la dose de savon.</p>
+            <p>Calculer combien de savon le calcaire de votre eau neutralise à chaque lavage.</p>
           </Link>
           <Link href="/outils/calculateur-surgraissage" className="path-card">
             <span>02</span>
             <h3>Calculateur de surgraissage</h3>
-            <p>Calculer la quantité théorique de soude ou de potasse selon les huiles, leur SAP, la pureté et le surgras.</p>
+            <p>Calculer la soude ou la potasse, et l’eau de la solution, selon les huiles, leur SAP, la pureté et le surgras.</p>
           </Link>
           <Link href="/outils/choisir-acide-ou-base" className="path-card">
             <span>03</span>

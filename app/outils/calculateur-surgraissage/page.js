@@ -147,6 +147,15 @@ export default function SuperfatCalculatorPage() {
           saisissez cette valeur.
         </p>
 
+        <h2>Et l’eau ?</h2>
+        <p>
+          La soude est dissoute dans de l’eau avant d’être mélangée aux huiles. L’outil calcule cette
+          eau à partir de la concentration choisie : eau = base × (100 − concentration) ÷ concentration.
+          L’eau ne change pas la chimie de la saponification, mais elle règle la vitesse à laquelle la
+          pâte épaissit et la durée de la cure. Elle doit être déminéralisée : le calcaire de l’eau du
+          robinet consomme une partie du savon formé.
+        </p>
+
         <h2>Pourquoi le résultat reste-t-il théorique ?</h2>
         <p>
           La valeur SAP reflète la quantité d’acides gras libres et estérifiés et dépend de la
@@ -189,6 +198,11 @@ export default function SuperfatCalculatorPage() {
             <li>
               <a href="/articles/quelle-balance-recettes-maison">
                 Pourquoi une balance à 1 g ne suffit pas pour peser la soude
+              </a>
+            </li>
+            <li>
+              <a href="/articles/savon-orange-cannelle">
+                Une recette complète olive, coco et karité : le savon orange-cannelle
               </a>
             </li>
             <li>
