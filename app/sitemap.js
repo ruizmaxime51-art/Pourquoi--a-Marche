@@ -14,6 +14,8 @@ export default function sitemap() {
     '/outils/lessive-eau-dure',
     '/outils/calculateur-surgraissage',
     '/outils/choisir-acide-ou-base',
+    '/outils/calculateur-saumure',
+    '/outils/dilution-huiles-essentielles',
   ];
   const categoryPaths = categoryList.map((c) => `/${c.slug}`);
 

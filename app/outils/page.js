@@ -38,6 +38,16 @@ export default function ToolsPage() {
             <h3>Choisir acide, base ou neutre</h3>
             <p>Diagnostiquer la tache, la surface et les produits déjà présents avant de nettoyer.</p>
           </Link>
+          <Link href="/outils/calculateur-saumure" className="path-card">
+            <span>04</span>
+            <h3>Calculateur de saumure</h3>
+            <p>Peser le sel au gramme près pour fermenter des légumes, à sec ou en saumure.</p>
+          </Link>
+          <Link href="/outils/dilution-huiles-essentielles" className="path-card">
+            <span>05</span>
+            <h3>Dilution des huiles essentielles</h3>
+            <p>Combien d’huile essentielle dans un baume, une crème ou un savon, en grammes et en gouttes.</p>
+          </Link>
         </div>
       </section>
     </main>

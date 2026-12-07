@@ -140,3 +140,21 @@ assert.equal(
 );
 
 console.log('PASS — calculateur de surgraissage et assistant acide/base vérifiés.');
+
+// Saumure et dilution
+const { calculateBrine } = await import('../lib/brine.js');
+const kraut = calculateBrine({ mode: 'sec', vegetables: 1000, percent: 2.3 });
+closeTo(kraut.salt, 23);
+const brine = calculateBrine({ mode: 'saumure', vegetables: 500, water: 500, percent: 5 });
+closeTo(brine.salt, 25);
+closeTo(brine.equilibrium, 2.44, 0.01);
+assert.ok(calculateBrine({ mode: 'sec', vegetables: 1000, percent: 1 }).warnings.length > 0);
+
+const { calculateDilution } = await import('../lib/dilution.js');
+const d = calculateDilution({ productMass: 100, usage: 'courant', oil: 'aucune', profile: 'adulte' });
+closeTo(d.grams, 2);
+assert.equal(d.drops, 44);
+const clove = calculateDilution({ productMass: 100, usage: 'courant', oil: 'girofle', profile: 'adulte' });
+closeTo(clove.percent, 0.5);
+assert.equal(calculateDilution({ productMass: 100, usage: 'courant', oil: 'aucune', profile: 'enfant' }).blocked, true);
+console.log('PASS — saumure et dilution vérifiées.');
