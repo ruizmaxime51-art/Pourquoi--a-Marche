@@ -12,7 +12,7 @@ function classify(th) {
   if (th < 8) return { key: 'tres-douce', label: 'Eau très douce' };
   if (th < 15) return { key: 'douce', label: 'Eau douce' };
   if (th < 30) return { key: 'moyenne', label: 'Eau moyennement dure à dure' };
-  return { key: 'dure', label: 'Eau très dure' };
+  return { key: 'dure', label: 'Eau dure à très dure' };
 }
 
 const fmt = (n, d = 1) => n.toLocaleString('fr-FR', { maximumFractionDigits: d, minimumFractionDigits: d });
