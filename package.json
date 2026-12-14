@@ -24,23 +24,23 @@
     "audit:media:public": "node scripts/check-public-media.mjs"
   },
   "dependencies": {
-    "@fontsource/roboto": "5.3.0",
+    "@fontsource/roboto": "5.3.1",
     "@upstash/ratelimit": "2.0.8",
     "@upstash/redis": "1.38.0",
     "@vercel/analytics": "^1.3.1",
     "gray-matter": "4.0.3",
-    "next": "15.5.25",
+    "next": "15.5.29",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "remark": "15.0.1",
-    "remark-gfm": "4.0.0",
+    "remark-gfm": "4.0.1",
     "remark-html": "16.0.1",
     "resend": "6.18.1",
-    "sharp": "0.35.4"
+    "sharp": "0.35.6"
   },
   "overrides": {
     "postcss": "8.5.24",
-    "sharp": "0.35.4",
+    "sharp": "0.35.6",
     "js-yaml": "3.15.2",
     "nanoid": "3.3.18"
   },
