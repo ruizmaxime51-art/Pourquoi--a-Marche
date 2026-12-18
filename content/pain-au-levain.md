@@ -26,6 +26,7 @@ related:
 - levain-ne-monte-pas
 - notion-fermentation-maison
 - quelle-balance-recettes-maison
+- ph-metre-pain-levain
 materiel:
   titre: Ce qu'il vous faut
   elements:

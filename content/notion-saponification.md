@@ -1,6 +1,9 @@
 ---
 title: 'La saponification : comment le corps gras devient savon'
-seoTitle: 'Saponification : comment une huile devient savon'
+seoTitle: 'Saponification : réaction, équation et indice de saponification'
+seoDescription: >-
+  La réaction de saponification expliquée : équation avec les formules (exemple de l’huile d’olive),
+  formule chimique du savon, indice de saponification et tableau converti en soude NaOH.
 category: comprendre
 type: notion
 materialHref: /articles/materiel-savon-maison#materiel
@@ -26,7 +29,24 @@ related:
   - savon-maison-trop-mou
   - materiel-savon-maison
   - levain-naturel-fermentation
-updated: '2026-09-10'
+updated: '2026-12-18'
+faq:
+  - question: Quelle est l’équation de la saponification ?
+    answer: >-
+      Bilan général : 1 triglycéride + 3 NaOH → 3 savons + 1 glycérol. Avec la trioléine, principal
+      triglycéride de l’huile d’olive : C57H104O6 + 3 NaOH → 3 C17H33COONa + C3H5(OH)3.
+  - question: Quelle est la formule chimique du savon ?
+    answer: >-
+      Un savon est un sel d’acide gras, de formule générale R–COO⁻ Na⁺ (ou K⁺ pour un savon mou à la
+      potasse). Exemples : oléate de sodium C17H33COONa, stéarate de sodium C17H35COONa.
+  - question: Comment passer de l’indice de saponification à la dose de soude ?
+    answer: >-
+      L’indice est donné en mg de KOH par gramme d’huile. Masse de NaOH = masse d’huile × indice ÷ 1402,5.
+      Pour 100 g d’huile d’olive (indice 190), cela fait environ 13,5 g de NaOH avant surgraissage.
+  - question: La saponification est-elle une synthèse ?
+    answer: >-
+      Oui, on parle aussi de synthèse du savon : la réaction fabrique des carboxylates (le savon) à partir
+      d’un ester (le triglycéride). Chimiquement, c’est une hydrolyse basique d’ester, totale et irréversible.
 ---
 
 Derrière chaque savon — de toilette, de Marseille, d'Alep, liquide ou solide — se cache une seule et même réaction chimique : la **saponification**. La comprendre, c'est comprendre pourquoi un savon lave, pourquoi certains sont doux et d'autres asséchants, et comment fabriquer le sien sans se tromper.
@@ -58,6 +78,40 @@ Sous l'action d'une **base forte** — la soude (hydroxyde de sodium, NaOH) ou l
 **1 triglycéride + 3 base → 3 savons + 1 glycérol**
 
 Ce rapport de **3 pour 1** est important : comme chaque triglycéride porte trois chaînes, il faut exactement trois molécules de base pour toutes les détacher. Cette proportion exacte est ce qui permettra, plus loin, de calculer la juste quantité de soude à utiliser.
+
+### L’équation avec les formules : l’exemple de l’huile d’olive
+
+L’huile d’olive est surtout faite de **trioléine**, un triglycéride portant trois chaînes d’acide oléique (C18:1). Son équation de saponification par la soude s’écrit :
+
+<div class="formula-box">
+
+**C₅₇H₁₀₄O₆ + 3 NaOH → 3 C₁₇H₃₃COONa + C₃H₅(OH)₃**
+
+trioléine + soude → oléate de sodium (le savon) + glycérol
+
+</div>
+
+L’équation est équilibrée : 57 carbones, 107 hydrogènes, 9 oxygènes et 3 sodiums de chaque côté. En masses molaires (trioléine 885,4 g/mol{{ref:trioleine-pubchem}}, NaOH 40,0 g/mol, oléate de sodium 304,4 g/mol, glycérol 92,1 g/mol), **100 g de trioléine consomment 13,6 g de soude** et donnent environ 103 g de savon et 10 g de glycérol.
+
+<div class="expert-block">
+
+🔬 **Pour aller plus loin — retrouver l’indice de saponification par le calcul**
+
+Saponifier une mole de trioléine demande 3 moles de KOH, soit 3 × 56,1 = 168,3 g. Rapporté à 1 g d’huile : 168,3 ÷ 885,4 × 1000 ≈ **190 mg KOH/g**. C’est exactement le milieu de la fourchette officielle de l’huile d’olive (184–196){{ref:codex-named-oils}} : l’indice de saponification n’est rien d’autre que la stœchiométrie de l’équation, pondérée par la composition réelle de l’huile.
+
+</div>
+
+### La formule chimique du savon
+
+Un savon est un **sel d’acide gras** : une longue chaîne carbonée R terminée par un groupe carboxylate, associée à un ion sodium ou potassium. Sa formule générale s’écrit **R–COO⁻ Na⁺** (savon dur, à la soude) ou **R–COO⁻ K⁺** (savon mou, à la potasse).
+
+Quelques exemples selon l’huile de départ :
+
+- **oléate de sodium**, C₁₇H₃₃COONa (huile d’olive) ;
+- **stéarate de sodium**, C₁₇H₃₅COONa (beurre de karité, suif) ;
+- **laurate de sodium**, C₁₁H₂₃COONa (huile de coco).
+
+Un savon fait maison est donc un **mélange** de ces sels, dans les proportions des acides gras de l’huile, plus le glycérol et l’huile restée libre grâce au surgras.
 
 ![Schéma de la réaction de saponification : un triglycéride réagit avec trois molécules de soude pour donner trois savons et du glycérol](/images/notion-sapo-1-reaction.webp)
 
@@ -203,6 +257,32 @@ La conversion découle du rapport des **masses molaires**. À nombre de moles é
 </div>
 
 *Plages SAP issues en priorité des normes Codex pour les huiles nommées, le beurre de cacao et les graisses animales{{ref:codex-named-oils}}{{ref:codex-cocoa-butter}}{{ref:codex-animal-fats}}. Pour le beurre de mangue, le chanvre et le jojoba, valeurs techniques recoupées avec SoapCalc et From Nature With Love{{ref:soapcalc-oils}}{{ref:fnwl-sap}}. L'indice du fournisseur du lot reste prioritaire.*
+
+### Le même tableau converti en soude (NaOH)
+
+Pour un savon dur, voici directement la masse de soude qui saponifie **100 g** de chaque corps gras, **sans surgras**. Calcul : indice SAP (valeur centrale du calculateur du site) × 0,713 ÷ 10. Retirez ensuite votre surgras (par exemple × 0,95 pour 5 %).
+
+<div class="table-scroll">
+
+| Corps gras | Indice SAP retenu (mg KOH/g) | NaOH pour 100 g d’huile (g) |
+|---|---|---|
+| Coco | 256,5 | 18,3 |
+| Palmiste | 242 | 17,3 |
+| Palme | 199,5 | 14,2 |
+| Saindoux | 197,5 | 14,1 |
+| Amande douce | 195 | 13,9 |
+| Beurre de cacao | 193 | 13,8 |
+| Tournesol | 190,5 | 13,6 |
+| Olive | 190 | 13,5 |
+| Colza faible en acide érucique | 187,5 | 13,4 |
+| Avocat | 186 | 13,3 |
+| Ricin | 180,5 | 12,9 |
+| Karité non raffiné | 177,5 | 12,7 |
+
+</div>
+
+Ces valeurs sont des **moyennes de fourchettes** : l’indice de votre lot, s’il figure sur le certificat du fournisseur, reste prioritaire. Le [calculateur de surgraissage](/outils/calculateur-surgraissage) fait ce calcul pour une recette entière, avec le surgras et l’eau.
+
 
 <div class="expert-block">
 

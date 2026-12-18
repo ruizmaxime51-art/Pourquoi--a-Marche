@@ -21,6 +21,7 @@ takeaways:
   - "Le YINMIK est polyvalent pour liquides, pâtes, levain et cosmétique"
   - "Le GIDIGI vise les aliments épais grâce à sa sonde pointue et son écran couleur"
 related:
+  - "ph-metre-pain-levain"
   - "notion-ph-nettoyants"
   - "notion-fermentation-maison"
   - "levain-naturel-fermentation"
@@ -199,6 +200,7 @@ méthode analytique spécifique{{ref:iso-soap-free-caustic}}.
 
 ## Où mesurer le pH sur le site
 
+- [Pain et levain : mesurer le pH d’une pâte ou d’une mie](/articles/ph-metre-pain-levain)
 - [Kombucha : un pH de 4,2 ou moins avant de boire](/articles/kombucha-maison)
 - [Sauce piquante fermentée : pH de 4,6 ou moins à chaque lot](/articles/sauce-piquante-fermentee)
 - [Huile ail-romarin : vérifier le trempage acide](/articles/huile-ail-romarin)

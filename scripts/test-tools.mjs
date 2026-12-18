@@ -158,3 +158,20 @@ const clove = calculateDilution({ productMass: 100, usage: 'courant', oil: 'giro
 closeTo(clove.percent, 0.5);
 assert.equal(calculateDilution({ productMass: 100, usage: 'courant', oil: 'aucune', profile: 'enfant' }).blocked, true);
 console.log('PASS — saumure et dilution vérifiées.');
+
+// IndexNow : sélection des pages récentes dans le sitemap.
+{
+  const { recentUrlsFromSitemap } = await import('../lib/indexnow.js');
+  const xml = `<urlset>
+<url><loc>https://www.chimiemaison.fr/a</loc><lastmod>2026-12-18T00:00:00.000Z</lastmod></url>
+<url><loc>https://www.chimiemaison.fr/b</loc><lastmod>2026-12-16T00:00:00.000Z</lastmod></url>
+<url><loc>https://www.chimiemaison.fr/c</loc><lastmod>2026-12-15T00:00:00.000Z</lastmod></url>
+<url><loc>https://www.chimiemaison.fr/d</loc></url>
+</urlset>`;
+  const got = recentUrlsFromSitemap(xml, new Date('2026-12-18T07:17:00Z'), 3);
+  const expected = ['https://www.chimiemaison.fr/a', 'https://www.chimiemaison.fr/b'];
+  if (JSON.stringify(got) !== JSON.stringify(expected)) {
+    throw new Error(`IndexNow : ${JSON.stringify(got)}`);
+  }
+  console.log('PASS — sélection IndexNow vérifiée.');
+}
