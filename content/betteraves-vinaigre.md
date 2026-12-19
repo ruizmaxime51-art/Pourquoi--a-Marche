@@ -22,6 +22,7 @@ takeaways:
 - Pourquoi le vinaigre rend ce légume peu acide sûr
 - Les temps de stérilisation selon l’altitude
 related:
+- sterilisateur-bocaux
 - pickles-oignons-rouges
 - notion-fermentation-maison
 - lacto-fermentation-guide-legumes

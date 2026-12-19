@@ -20,6 +20,7 @@ takeaways:
   - 'La Lagrange Ligne est la plus polyvalente pour yaourts et faisselles'
   - 'La SEB Multidélices convient aux familles qui veulent 12 pots d’un coup'
 related:
+  - quel-thermometre-cuisine
   - yaourt-maison
   - notion-fermentation-maison
   - kefir-de-fruits

@@ -22,6 +22,7 @@ takeaways:
 - Pourquoi la compote doit être bouillante au remplissage
 - Les temps de stérilisation pour 500 ml et 1 L
 related:
+- sterilisateur-bocaux
 - marmelade-oranges
 - aliments-conserver-hors-frigo
 - confiture-sans-cuisson-crufiture

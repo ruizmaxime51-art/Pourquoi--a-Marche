@@ -22,6 +22,7 @@ takeaways:
 - Pourquoi le liquide de départ protège la fermentation
 - Le pH cible et les signes de contamination
 related:
+- materiel-kombucha
 - kefir-de-fruits
 - vinaigre-de-cidre-maison
 - notion-fermentation-maison

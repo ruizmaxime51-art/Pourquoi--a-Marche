@@ -21,6 +21,7 @@ takeaways:
   - 'Le point de nappe correspond à environ 104 °C au niveau de la mer'
   - 'Une confiture liquide manque souvent de concentration, rarement de temps'
 related:
+  - quel-thermometre-cuisine
   - marmelade-oranges
   - pate-de-coings
   - confiture-sans-cuisson-crufiture

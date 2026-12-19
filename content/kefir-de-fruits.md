@@ -22,6 +22,7 @@ takeaways:
 - Ce que sont les grains de kéfir
 - La seconde fermentation sans faire exploser de bouteille
 related:
+- materiel-kombucha
 - kombucha-maison
 - yaourt-maison
 - notion-fermentation-maison
