@@ -27,6 +27,7 @@ takeaways:
 - Prétraiter une tache sèche avec un produit contenant des enzymes
 - Réserver le percarbonate aux textiles compatibles et à une deuxième étape
 related:
+- notion-enzymes-oxygene-actif-linge
 - percarbonate-de-soude-linge
 - notion-tensioactifs
 - lessive-maison-traces-blanches

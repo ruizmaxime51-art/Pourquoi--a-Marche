@@ -22,6 +22,7 @@ takeaways:
 - Ce que fait chaque étape, de l’autolyse à la cuisson
 - Comment savoir si la pâte est prête
 related:
+- cocotte-pain-levain
 - levain-naturel-fermentation
 - levain-ne-monte-pas
 - notion-fermentation-maison

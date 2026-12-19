@@ -15,6 +15,7 @@ takeaways:
 - Doser en grammes sans dépasser la notice du produit
 - Comprendre l'effet de la température et éviter les mélanges inutiles
 related:
+- notion-enzymes-oxygene-actif-linge
 - enlever-tache-sang-vetement
 - lessive-maison-traces-blanches
 - notion-tensioactifs

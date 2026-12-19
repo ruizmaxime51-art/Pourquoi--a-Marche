@@ -22,6 +22,7 @@ takeaways:
 - Pourquoi l'ail dans l'huile est un risque
 - Le trempage acide qui change tout
 related:
+- notion-oxydation-huiles-rancissement
 - sel-agrumes
 - aliments-conserver-hors-frigo
 - bandelettes-ph-ou-phmetre

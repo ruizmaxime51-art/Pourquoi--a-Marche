@@ -21,6 +21,7 @@ takeaways:
   - Ajouter du produit sans identifier la cause peut aggraver les dépôts
   - 'En eau très dure, une lessive au savon reste structurellement défavorable'
 related:
+  - notion-calcaire-durete-eau
   - notion-tensioactifs
   - percarbonate-de-soude-linge
   - enlever-tache-sang-vetement

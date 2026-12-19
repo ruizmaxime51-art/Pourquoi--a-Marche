@@ -22,6 +22,7 @@ takeaways:
 - Le rôle du sel et du jus de citron
 - Comment les utiliser et les conserver
 related:
+- notion-sel-osmose-conservation
 - choucroute-maison
 - marmelade-oranges
 - notion-fermentation-maison

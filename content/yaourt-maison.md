@@ -22,6 +22,7 @@ takeaways:
 - Les deux températures à respecter
 - Pourquoi le lait épaissit en devenant acide
 related:
+- yaourtiere-ou-pas
 - beurre-de-culture
 - kefir-de-fruits
 - notion-fermentation-maison

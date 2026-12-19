@@ -22,6 +22,7 @@ takeaways:
 - 'Pourquoi 2,25 à 2,5 % de sel, pas plus, pas moins'
 - Température, durée et signes d’alerte
 related:
+- notion-sel-osmose-conservation
 - chou-rouge-lacto-fermente
 - lacto-fermentation-legumes-securite
 - notion-fermentation-maison

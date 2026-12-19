@@ -22,6 +22,7 @@ takeaways:
 - Le rôle du blanc des agrumes, du sucre et du citron
 - La mise en pots et le temps de stérilisation testés
 related:
+- notion-pectine-gelification
 - pate-de-coings
 - ecorces-orange-confites
 - confiture-sans-cuisson-crufiture

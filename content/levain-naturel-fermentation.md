@@ -20,6 +20,7 @@ takeaways:
 - Savoir quand le nourrir et quand l’utiliser
 - Choisir une farine fiable pour démarrer
 related:
+- cocotte-pain-levain
 - notion-fermentation-maison
 - lacto-fermentation-legumes-securite
 - notion-saponification

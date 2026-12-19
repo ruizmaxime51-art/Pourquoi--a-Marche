@@ -22,6 +22,7 @@ takeaways:
 - La quantité de soude et le surgras expliqués
 - Les protections indispensables
 related:
+- notion-oxydation-huiles-rancissement
 - savon-surgras-saponification
 - materiel-savon-maison
 - savon-maison-trop-mou

@@ -19,6 +19,7 @@ takeaways:
 - Choisir entre salage à sec et saumure externe selon la découpe
 - Composer les aromates sans ralentir ou perturber la fermentation
 related:
+- notion-sel-osmose-conservation
 - notion-fermentation-maison
 - lacto-fermentation-legumes-securite
 - levain-naturel-fermentation

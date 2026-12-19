@@ -22,6 +22,7 @@ takeaways:
 - Pourquoi le coing gélifie mieux que les autres fruits
 - Le test de cuisson et le séchage
 related:
+- notion-pectine-gelification
 - marmelade-oranges
 - chutney-figues
 - confiture-sans-cuisson-crufiture

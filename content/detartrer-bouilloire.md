@@ -22,6 +22,7 @@ takeaways:
 - Ce qui se passe quand l'acide rencontre le calcaire
 - Pourquoi l'acide citrique plutôt que le vinaigre
 related:
+- notion-calcaire-durete-eau
 - verres-ternis-lave-vaisselle
 - lessive-maison-traces-blanches
 - notion-ph-nettoyants

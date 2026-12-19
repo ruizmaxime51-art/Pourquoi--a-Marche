@@ -22,6 +22,7 @@ takeaways:
 - Pourquoi la cire d'abeille protège du froid
 - Comment régler la dureté
 related:
+- notion-emulsions-cosmetiques
 - baume-levres-maison
 - beurre-corporel-fouette
 - gommage-sucre

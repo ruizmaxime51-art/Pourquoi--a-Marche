@@ -32,6 +32,7 @@ takeaways:
   - "Les calculs donnent une masse cible, mais ne prouvent pas à eux seuls la stabilité du pot"
   - "Sans procédé validé et mesure adaptée, une préparation non cuite reste au réfrigérateur ou au congélateur"
 related:
+  - "notion-pectine-gelification"
   - "aliments-conserver-hors-frigo"
   - "quelle-balance-recettes-maison"
   - "bandelettes-ph-ou-phmetre"

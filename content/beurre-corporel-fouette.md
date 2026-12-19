@@ -22,6 +22,7 @@ takeaways:
 - Pourquoi on le fouette une fois refroidi
 - Comment éviter les petits grains
 related:
+- notion-emulsions-cosmetiques
 - baume-mains
 - gommage-sucre
 - baume-levres-maison
