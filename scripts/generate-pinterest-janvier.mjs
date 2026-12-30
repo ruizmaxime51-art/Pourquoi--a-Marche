@@ -40,6 +40,9 @@ for (const { k, date, slug } of slots) {
   const titre = `${p.accroche} – ${p.promesse}`.slice(0, 100);
   let desc = `${m.excerpt} ${motDoc[m.type] || 'Sur la page'} : ${(m.takeaways || []).join(' · ')}. Explications scientifiques sourcées sur chimiemaison.fr.`;
   if (desc.length > 500) desc = `${m.excerpt} Explications scientifiques sourcées sur chimiemaison.fr.`.slice(0, 500);
+  // Photo sous licence Creative Commons : le crédit accompagne l'épingle.
+  const c = m.imageCredit;
+  if (c && /CC/.test(c.license || '')) desc = `${desc} Photo : ${c.author}, ${c.source}, ${c.license.replace(/^licence /, '')}.`;
   const media = k === 'n' ? `${SITE}/pins/${slug}.png` : `${SITE}/pins/v2/${slug}.png`;
   const lien = `${SITE}/articles/${slug}?utm_source=pinterest&utm_medium=social&utm_campaign=${k === 'n' ? 'janvier27' : 'janvier27-v2'}`;
   const sujet = (m.seoTitle || m.title).split(/[:?]/)[0].trim().toLowerCase();
