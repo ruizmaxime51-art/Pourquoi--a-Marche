@@ -12,8 +12,8 @@ excerpt: >-
 formula: cocotte préchauffée + couvercle = vapeur piégée = pain qui gonfle
 image: 'https://images.unsplash.com/photo-1585478259844-06d7b756b082?auto=format&fit=crop&w=1600&q=80'
 imageAlt: Pain au levain sur une table en bois
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Le couvercle garde la vapeur : la croûte reste souple et le pain gonfle'

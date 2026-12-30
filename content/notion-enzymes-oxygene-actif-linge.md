@@ -13,8 +13,8 @@ formula: tache protéique → protéase ; tache colorée → oxydant (percarbona
 image: /images/percarbonate-linge-hero.webp
 heroFit: cover
 imageAlt: Mains gantées mesurant du percarbonate de soude près d’un bol d’eau et de linge blanc
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Les enzymes découpent une famille de taches précise'

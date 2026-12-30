@@ -12,8 +12,8 @@ excerpt: >-
 formula: 43 °C stables × 4 à 12 h = yaourt pris
 image: 'https://images.unsplash.com/photo-1581868164904-77b124b80242?auto=format&fit=crop&w=1600&q=80'
 imageAlt: Bocal en verre rempli de yaourt
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Pour une fournée de temps en temps, un four éteint ou une glacière suffit'

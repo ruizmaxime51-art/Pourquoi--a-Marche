@@ -13,8 +13,8 @@ formula: 1 °f = 10 mg de CaCO₃ par litre
 image: 'https://images.unsplash.com/photo-1608193851971-96c2a1f2896c?auto=format&fit=crop&w=1600&q=80'
 heroFit: cover
 imageAlt: Bouilloire en inox sur un plan de travail blanc
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'La dureté mesure le calcium et le magnésium dissous'

@@ -29,7 +29,7 @@ related:
   - savon-maison-trop-mou
   - materiel-savon-maison
   - levain-naturel-fermentation
-updated: '2026-12-18'
+updated: '2026-12-30'
 faq:
   - question: Quelle est l’équation de la saponification ?
     answer: >-

@@ -12,8 +12,8 @@ excerpt: >-
 formula: 0 °C dans la glace, 100 °C dans l’eau bouillante = thermomètre juste
 image: 'https://images.unsplash.com/photo-1619186590398-297636628483?auto=format&fit=crop&w=1600&q=80'
 imageAlt: Framboises dans un bocal en verre
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Une sonde pliable à lecture rapide couvre presque tous les usages du site'

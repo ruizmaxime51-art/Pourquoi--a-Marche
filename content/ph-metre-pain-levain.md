@@ -15,8 +15,8 @@ excerpt: >-
 formula: 'pain au levain : pH de la mie ≤ 4,3'
 image: /images/equipement-comparatif-ph-v2.webp
 imageAlt: Deux pH-mètres numériques, des bandelettes et des sachets d’étalonnage sur un plan de travail
-date: '2026-12-18'
-updated: '2026-12-18'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'En France, un pain vendu « au levain » doit avoir une mie à pH 4,3 au maximum'

@@ -12,8 +12,8 @@ excerpt: >-
 formula: thé sucré + mère + verre + tissu + 7 à 14 jours = kombucha
 image: 'https://images.unsplash.com/photo-1573812914274-226dc19fbe17?auto=format&fit=crop&w=1600&q=80'
 imageAlt: Grand bocal de kombucha avec sa mère flottant à la surface
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Le minimum : une mère vivante, un bocal en verre, un tissu et un élastique'

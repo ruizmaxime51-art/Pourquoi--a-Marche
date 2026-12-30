@@ -12,8 +12,8 @@ excerpt: >-
 formula: aliment acide (pH ≤ 4,6) + bain à 100 °C = conserve adaptée
 image: 'https://images.unsplash.com/photo-1745964276896-96f8e8eb0e4e?auto=format&fit=crop&w=1600&q=80'
 imageAlt: Bocaux de compote de pommes rangés sur une étagère en bois
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Un stérilisateur électrique chauffe l’eau à 100 °C au maximum'

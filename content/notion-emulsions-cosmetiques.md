@@ -13,8 +13,8 @@ formula: huile + eau + émulsionnant + énergie = émulsion (temporaire)
 image: 'https://images.unsplash.com/photo-1762840192336-575fba31d28c?auto=format&fit=crop&w=1600&q=80'
 heroFit: cover
 imageAlt: Mains prélevant un beurre corporel dans une boîte métallique
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Une émulsion n’est jamais stable pour toujours, seulement ralentie'

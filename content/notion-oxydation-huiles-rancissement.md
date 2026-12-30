@@ -13,8 +13,8 @@ formula: acide gras insaturé + O₂ (+ lumière, chaleur, métaux) → hydroper
 image: 'https://images.unsplash.com/photo-1638324396229-632af05042dd?auto=format&fit=crop&w=1600&q=80'
 heroFit: cover
 imageAlt: Bouteille d'huile à l'ail sur un plan de travail
-date: '2026-12-19'
-updated: '2026-12-19'
+date: '2026-12-30'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Plus une huile est insaturée, plus elle s’oxyde vite'
