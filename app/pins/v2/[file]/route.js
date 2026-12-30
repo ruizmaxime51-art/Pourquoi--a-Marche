@@ -1,6 +1,8 @@
 import { ImageResponse } from 'next/og';
 import { getAllArticlesMeta } from '@/lib/articles';
-import { pins, testStyle } from '@/lib/pins';
+import { pins, testStyle, repinsV2 } from '@/lib/pins';
+
+const styleV2 = [...testStyle, ...repinsV2];
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -15,7 +17,7 @@ const H = 1500;
 
 export function generateStaticParams() {
   const slugs = new Set(getAllArticlesMeta().map((a) => a.slug));
-  return testStyle.filter((s) => slugs.has(s) && pins[s]).map((s) => ({ file: `${s}.png` }));
+  return styleV2.filter((s) => slugs.has(s) && pins[s]).map((s) => ({ file: `${s}.png` }));
 }
 
 async function loadGoogleFont(family, weight, text) {
@@ -35,7 +37,7 @@ async function fetchWithRetry(url, tries = 4) {
   let lastErr;
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(url, { headers: { Accept: 'image/jpeg,image/*' } });
+      const res = await fetch(url, { headers: { Accept: 'image/jpeg,image/*', 'User-Agent': 'chimiemaison-pins/1.0 (https://www.chimiemaison.fr)' } });
       if (res.ok) return Buffer.from(await res.arrayBuffer());
       lastErr = new Error(`HTTP ${res.status}`);
     } catch (e) {
@@ -50,6 +52,7 @@ async function photoSrc(image) {
   let buf;
   const m = /^(https:\/\/images\.unsplash\.com\/photo-[\w-]+)/.exec(image || '');
   if (m) buf = await fetchWithRetry(`${m[1]}?fm=jpg&fit=crop&w=${W}&h=${H}&q=80`);
+  else if (/^https:\/\/upload\.wikimedia\.org\//.test(image || '')) buf = await fetchWithRetry(image);
   else if (image && image.startsWith('/')) buf = await fs.readFile(path.join(process.cwd(), 'public', image));
   else throw new Error(`Image non prise en charge : ${image}`);
   const jpg = await sharp(buf).rotate().resize(W, H, { fit: 'cover', position: sharp.strategy.attention }).toColorspace('srgb').jpeg({ quality: 82 }).toBuffer();
@@ -61,7 +64,7 @@ export async function GET(_req, { params }) {
   const slug = file.replace(/\.png$/, '');
   const pin = pins[slug];
   const meta = getAllArticlesMeta().find((a) => a.slug === slug);
-  if (!pin || !meta || !testStyle.includes(slug)) return new Response('Not found', { status: 404 });
+  if (!pin || !meta || !styleV2.includes(slug)) return new Response('Not found', { status: 404 });
 
   const photo = await photoSrc(meta.image);
   const allText = `${pin.accroche}${pin.promesse}chimiemaison.fr`;

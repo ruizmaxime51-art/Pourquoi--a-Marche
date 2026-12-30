@@ -24,6 +24,7 @@ related:
 - bandelettes-ph-ou-phmetre
 - notion-fermentation-maison
 - flacon-nettoyant-maison
+- bicarbonate-vinaigre-ca-nettoie
 ---
 
 On présente souvent les nettoyants maison comme une liste d'ingrédients : vinaigre, bicarbonate,

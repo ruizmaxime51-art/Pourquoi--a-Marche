@@ -26,6 +26,7 @@ related:
   - lacto-fermentation-guide-legumes
   - chou-rouge-lacto-fermente
   - notion-fermentation-maison
+  - absorbeur-humidite-hygrometre
 faq:
   - question: Pourquoi le sel conserve-t-il les aliments ?
     answer: >-

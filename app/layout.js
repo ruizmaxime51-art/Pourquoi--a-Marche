@@ -68,6 +68,7 @@ export default function RootLayout({ children }) {
                   <Link href="/entretien">Entretien</Link>
                   <Link href="/conservation">Conservation</Link>
                   <Link href="/fermentation">Fermentation</Link>
+                  <Link href="/cuisine">Cuisine</Link>
                 </div>
               </details>
               <Link href="/comprendre" className="nav-accent">Comprendre</Link>

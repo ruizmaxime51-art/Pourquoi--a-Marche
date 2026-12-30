@@ -44,7 +44,7 @@ async function fetchWithRetry(url, tries = 4) {
   let lastErr;
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(url, { headers: { Accept: 'image/jpeg,image/*' } });
+      const res = await fetch(url, { headers: { Accept: 'image/jpeg,image/*', 'User-Agent': 'chimiemaison-pins/1.0 (https://www.chimiemaison.fr)' } });
       if (res.ok) return Buffer.from(await res.arrayBuffer());
       lastErr = new Error(`HTTP ${res.status}`);
     } catch (e) {
@@ -59,6 +59,7 @@ async function photoSrc(image) {
   let buf;
   const m = /^(https:\/\/images\.unsplash\.com\/photo-[\w-]+)/.exec(image || '');
   if (m) buf = await fetchWithRetry(`${m[1]}?fm=jpg&fit=crop&w=${W}&h=980&q=80`);
+  else if (/^https:\/\/upload\.wikimedia\.org\//.test(image || '')) buf = await fetchWithRetry(image);
   else if (image && image.startsWith('/')) buf = await fs.readFile(path.join(process.cwd(), 'public', image));
   else throw new Error(`Image non prise en charge : ${image}`);
   const jpg = await sharp(buf).rotate().resize(W, 980, { fit: 'cover', position: sharp.strategy.attention }).toColorspace('srgb').jpeg({ quality: 82 }).toBuffer();

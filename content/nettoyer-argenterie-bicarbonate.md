@@ -26,6 +26,7 @@ related:
 - nettoyant-ph-melanges-dangereux
 - enlever-tache-vin-rouge
 - verres-ternis-lave-vaisselle
+- bicarbonate-vinaigre-ca-nettoie
 materiel:
   titre: Ce qu'il vous faut
   elements:

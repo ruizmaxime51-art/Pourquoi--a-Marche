@@ -26,6 +26,8 @@ related:
 - notion-ph-nettoyants
 - nettoyant-ph-melanges-dangereux
 - verres-ternis-lave-vaisselle
+- buee-condensation-fenetres-hiver
+- degivrant-pare-brise-maison
 materiel:
   titre: Ce qu'il vous faut
   elements:

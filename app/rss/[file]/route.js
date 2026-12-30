@@ -1,5 +1,5 @@
 import { getAllArticlesMeta } from '@/lib/articles';
-import { pins, tableaux, tableauDe, importGroupe, dejaSurPinterest, testStyle } from '@/lib/pins';
+import { pins, tableaux, tableauDe, importGroupe, dejaSurPinterest, testStyle, importJanvier } from '@/lib/pins';
 import { SITE_URL, SITE_NAME } from '@/lib/site';
 
 // Flux RSS pour la publication automatique sur Pinterest : un flux par tableau.
@@ -21,7 +21,7 @@ export async function GET(_req, { params }) {
   const tableau = tableaux[cle];
   if (!tableau) return new Response('Not found', { status: 404 });
 
-  const exclus = new Set([...importGroupe, ...dejaSurPinterest]);
+  const exclus = new Set([...importGroupe, ...dejaSurPinterest, ...importJanvier]);
   const articles = getAllArticlesMeta().filter(
     (a) => pins[a.slug] && !exclus.has(a.slug) && tableauDe(a.slug, a.category) === cle,
   );

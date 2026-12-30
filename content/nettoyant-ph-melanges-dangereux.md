@@ -27,6 +27,7 @@ related:
 - levain-naturel-fermentation
 - quelle-balance-recettes-maison
 - gants-lunettes-risque-chimique
+- bicarbonate-vinaigre-ca-nettoie
 materiel:
   titre: Le matériel de ces recettes, en un coup d'œil
   elements:

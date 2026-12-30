@@ -10,6 +10,7 @@ const recipeLinks = [
   { href: '/entretien', label: 'Entretien' },
   { href: '/conservation', label: 'Conservation' },
   { href: '/fermentation', label: 'Fermentation' },
+  { href: '/cuisine', label: 'Cuisine' },
 ];
 
 const mainLinks = [
