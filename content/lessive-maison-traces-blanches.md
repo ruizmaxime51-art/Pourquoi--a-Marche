@@ -4,7 +4,7 @@ seoTitle: 'Lessive maison : éviter les traces blanches'
 seoDescription: >-
   Savon calcaire, surdosage ou rinçage insuffisant : identifier l'origine des dépôts blancs d'une lessive
   maison et savoir quand la recette au savon n'est pas adaptée à votre eau.
-keywords: 'lessive maison traces blanches, dépôt blanc lessive savon, lessive maison eau dure, savon calcaire linge'
+keywords: 'lessive maison traces blanches, lessive maison trop solide, lessive maison en gel, dépôt blanc lessive savon, lessive maison eau dure, savon calcaire linge'
 category: entretien
 type: guide
 excerpt: >-
@@ -14,7 +14,7 @@ formula: 2 R–COO⁻Na⁺ + Ca²⁺ → (R–COO)₂Ca ↓
 image: /images/notion-tensio-9-eau-dure.webp
 imageAlt: Schéma comparant le comportement du savon en eau douce et la formation de dépôts en eau dure
 date: '2026-07-16'
-updated: '2026-09-11'
+updated: '2026-12-30'
 sommaire: true
 takeaways:
   - 'Le dépôt blanc du savon en eau dure est un sel de calcium insoluble, pas un résidu de poudre'
@@ -26,6 +26,11 @@ related:
   - percarbonate-de-soude-linge
   - enlever-tache-sang-vetement
 faq:
+  - question: Pourquoi ma lessive maison au savon est-elle devenue solide ?
+    answer: >-
+      En refroidissant, le savon devient moins soluble et forme un gel ou cristallise, d’autant plus que la
+      préparation est concentrée ou contient des cristaux de soude. La réchauffer au bain-marie et la mixer la
+      rend de nouveau homogène.
   - question: Pourquoi ma lessive au savon laisse-t-elle des traces uniquement sur le linge foncé ?
     answer: >-
       Le dépôt se forme sur tout le linge, mais il n'est visible que par contraste. Les sels de calcium des
@@ -207,6 +212,25 @@ restent solubles (sulfates, sulfonates), ou des tensioactifs **non ioniques** in
 charges, complétés par des séquestrants qui capturent le calcium avant qu'il n'atteigne le
 tensioactif. Ce mécanisme est détaillé dans la
 [notion sur les tensioactifs](/articles/notion-tensioactifs).
+
+## Ma lessive maison est devenue solide ou en gel
+
+C’est l’autre problème classique des lessives au savon : la préparation, liquide quand elle était chaude, se fige en gel ou en bloc dans le bidon. Ce n’est pas une erreur grave, et c’est la même chimie que celle des traces.
+
+**Le froid.** Un savon sodique ne se dissout bien qu’au-dessus d’une certaine température, son point de Krafft{{ref:jaocs-krafft}}. En refroidissant, une partie du savon ne reste plus dissoute : il cristallise ou forme un gel. Les savons riches en acides gras saturés (huile de palme, coprah, suif) y sont plus sensibles que les savons riches en huile d’olive.
+
+**La concentration.** Plus la préparation contient de savon par litre d’eau, plus elle épaissit en refroidissant.
+
+**Les cristaux de soude dans le bidon.** Ajouter beaucoup d’ions sodium rend le savon moins soluble : c’est le principe du « relargage », que les savonniers utilisent justement pour séparer le savon de l’eau. Une lessive qui contient des cristaux de soude a donc plus de chances de se figer.
+
+Pour la rattraper :
+
+1. **Réchauffer** le bidon au bain-marie et remuer, ou passer la préparation au mixeur plongeant : elle redevient homogène.
+2. **Diluer** avec de l’eau chaude si elle reste trop épaisse, en notant la quantité ajoutée pour ajuster la dose ensuite.
+3. **Mettre les cristaux de soude à part**, directement dans le tambour, plutôt que dans le bidon.
+4. **Stocker à température ambiante**, pas dans un garage froid.
+
+Une lessive en gel reste utilisable si elle se disperse bien dans l’eau du lavage. Si des morceaux restent visibles sur le linge, elle est trop concentrée ou l’eau du programme est trop froide pour elle.
 
 ## Le plan de test le plus court
 
