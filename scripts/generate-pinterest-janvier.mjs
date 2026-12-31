@@ -3,31 +3,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
-import { pins, tableaux, tableauDe, importJanvier, repinsV2 } from '../lib/pins.js';
+import { pins, tableaux, tableauDe } from '../lib/pins.js';
+import { planJanvier } from '../lib/planJanvier.js';
 
 const SITE = 'https://www.chimiemaison.fr';
 const meta = (slug) => matter(fs.readFileSync(path.join('content', `${slug}.md`), 'utf8')).data;
 
-// Ordre des nouvelles pages : saison d'abord (couronne des rois avant l'Épiphanie), crêpes vers la mi-janvier.
-const nouvelles = [
-  'couronne-des-rois-levain', 'buee-condensation-fenetres-hiver', 'degivrant-pare-brise-maison',
-  'bicarbonate-vinaigre-ca-nettoie', 'absorbeur-humidite-hygrometre', 'notion-pectine-gelification',
-  'yaourtiere-ou-pas', 'notion-calcaire-durete-eau', 'cocotte-pain-levain', 'notion-emulsions-cosmetiques',
-  'materiel-kombucha', 'notion-sel-osmose-conservation', 'crepes-au-levain', 'quel-thermometre-cuisine',
-  'notion-enzymes-oxygene-actif-linge', 'sterilisateur-bocaux', 'notion-oxydation-huiles-rancissement',
-];
-if (nouvelles.length !== importJanvier.length || nouvelles.some((s) => !importJanvier.includes(s))) throw new Error('liste nouvelles ≠ importJanvier');
-
-const heures = ['08:00:00', '13:00:00', '20:00:00'];
-const slots = [];
-let n = 0, r = 0;
-for (let jour = 1; jour <= 15; jour += 1) {
-  const date = `2027-01-${String(jour).padStart(2, '0')}`;
-  // 17 nouvelles + 28 reprises : deux nouvelles les jours 1 et 2, une ensuite.
-  const plan = jour <= 2 ? ['n', 'r', 'n'] : ['n', 'r', 'r'];
-  plan.forEach((k, i) => slots.push({ k, date: `${date}T${heures[i]}`, slug: k === 'n' ? nouvelles[n++] : repinsV2[r++] }));
-}
-if (n !== 17 || r !== 28) throw new Error(`répartition ${n}/${r}`);
+const slots = planJanvier();
 
 const motDoc = { recette: 'Dans la recette', guide: 'Dans le guide', notion: "Dans l'article", comparatif: 'Dans le comparatif', repere: "Dans l'article" };
 const csv = (v) => (/[",\n]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
