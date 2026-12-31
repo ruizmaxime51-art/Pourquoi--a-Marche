@@ -26,6 +26,7 @@ related:
 - quel-thermometre-cuisine
 - quelle-balance-recettes-maison
 - extrait-vanille-maison
+- couronne-des-rois-levain
 materiel:
   titre: Ce qu'il vous faut
   elements:

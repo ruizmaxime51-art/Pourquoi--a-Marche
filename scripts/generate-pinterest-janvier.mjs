@@ -8,12 +8,12 @@ import { pins, tableaux, tableauDe, importJanvier, repinsV2 } from '../lib/pins.
 const SITE = 'https://www.chimiemaison.fr';
 const meta = (slug) => matter(fs.readFileSync(path.join('content', `${slug}.md`), 'utf8')).data;
 
-// Ordre des nouvelles pages : saison d'abord (galette avant l'Épiphanie), crêpes vers la mi-janvier.
+// Ordre des nouvelles pages : saison d'abord (couronne des rois avant l'Épiphanie), crêpes vers la mi-janvier.
 const nouvelles = [
-  'galette-des-rois-frangipane', 'buee-condensation-fenetres-hiver', 'degivrant-pare-brise-maison',
+  'couronne-des-rois-levain', 'buee-condensation-fenetres-hiver', 'degivrant-pare-brise-maison',
   'bicarbonate-vinaigre-ca-nettoie', 'absorbeur-humidite-hygrometre', 'notion-pectine-gelification',
   'yaourtiere-ou-pas', 'notion-calcaire-durete-eau', 'cocotte-pain-levain', 'notion-emulsions-cosmetiques',
-  'materiel-kombucha', 'notion-sel-osmose-conservation', 'pate-a-crepes-chandeleur', 'quel-thermometre-cuisine',
+  'materiel-kombucha', 'notion-sel-osmose-conservation', 'crepes-au-levain', 'quel-thermometre-cuisine',
   'notion-enzymes-oxygene-actif-linge', 'sterilisateur-bocaux', 'notion-oxydation-huiles-rancissement',
 ];
 if (nouvelles.length !== importJanvier.length || nouvelles.some((s) => !importJanvier.includes(s))) throw new Error('liste nouvelles ≠ importJanvier');

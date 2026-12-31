@@ -26,6 +26,7 @@ related:
 - yaourt-maison
 - quelle-balance-recettes-maison
 - extrait-vanille-maison
+- crepes-au-levain
 materiel:
   titre: Ce qu'il vous faut
   elements:

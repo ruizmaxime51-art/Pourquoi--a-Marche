@@ -29,6 +29,8 @@ related:
 - ph-metre-pain-levain
 - quelle-balance-recettes-maison
 - lacto-fermentation-guide-legumes
+- couronne-des-rois-levain
+- crepes-au-levain
 materiel:
   titre: Le matériel de cette recette, en un coup d'œil
   elements:

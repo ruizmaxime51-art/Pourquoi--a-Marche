@@ -27,6 +27,7 @@ related:
   - notion-fermentation-maison
   - quelle-balance-recettes-maison
   - ph-metre-pain-levain
+  - couronne-des-rois-levain
 faq:
   - question: À quelle vitesse un levain doit-il monter ?
     answer: >-

@@ -28,6 +28,7 @@ related:
 - notion-fermentation-maison
 - quelle-balance-recettes-maison
 - ph-metre-pain-levain
+- crepes-au-levain
 materiel:
   titre: Ce qu'il vous faut
   elements:

@@ -25,6 +25,7 @@ related:
 - marmelade-oranges
 - extrait-vanille-maison
 - chutney-figues
+- couronne-des-rois-levain
 materiel:
   titre: Ce qu'il vous faut
   elements:
