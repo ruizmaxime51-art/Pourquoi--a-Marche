@@ -6,15 +6,15 @@ category: bien-sequiper
 type: comparatif
 excerpt: 'Avant d''acheter un absorbeur, mesurez. Ce que fait vraiment le chlorure de calcium, dans quelles pièces il sert, et deux hygromètres pour savoir si vous avez un problème.'
 formula: CaCl₂ + H₂O de l'air → saumure
-image: 'https://images.unsplash.com/photo-1515764371993-7995b2dba0b9?auto=format&fit=crop&w=1600&q=80'
-imageAlt: Fenêtre blanche avec un rideau léger
+image: '/images/absorbeur-humidite-hygrometre.webp'
+imageAlt: "Absorbeur d'humidité et hygromètre posés dans une armoire à vêtements, en hiver"
 imageCredit:
-  author: Ozgu Ozden
-  authorUrl: 'https://unsplash.com/@ozgut'
-  source: Unsplash
-  sourceUrl: 'https://unsplash.com/@ozgut'
-  license: licence Unsplash
-  licenseUrl: 'https://unsplash.com/license'
+  label: Image générée par IA
+  author: Higgsfield (Seedream 4.5)
+  authorUrl: 'https://higgsfield.ai'
+  source: illustration
+  sourceUrl: 'https://higgsfield.ai'
+  changes: ce n'est pas une photo de cette recette ni un résultat mesuré
 date: '2026-12-30'
 updated: '2026-12-30'
 sommaire: true

@@ -42,6 +42,7 @@ for (const { k, date, slug } of slots) {
   if (desc.length > 500) desc = `${m.excerpt} Explications scientifiques sourcées sur chimiemaison.fr.`.slice(0, 500);
   // Photo sous licence Creative Commons : le crédit accompagne l'épingle.
   const c = m.imageCredit;
+  if (c && /IA/.test(c.label || '')) desc = `${desc} Image générée par IA.`;
   if (c && /CC/.test(c.license || '')) desc = `${desc} Photo : ${c.author}, ${c.source}, ${c.license.replace(/^licence /, '')}.`;
   const media = k === 'n' ? `${SITE}/pins/${slug}.png` : `${SITE}/pins/v2/${slug}.png`;
   const lien = `${SITE}/articles/${slug}?utm_source=pinterest&utm_medium=social&utm_campaign=${k === 'n' ? 'janvier27' : 'janvier27-v2'}`;

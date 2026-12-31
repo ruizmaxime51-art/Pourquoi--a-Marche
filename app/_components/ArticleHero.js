@@ -47,7 +47,7 @@ export default function ArticleHero({ article }) {
           </div>
           {article.imageCredit && (
             <figcaption className="article-hero-credit">
-              Photo :{' '}
+              {article.imageCredit.label || 'Photo'} :{' '}
               <a href={article.imageCredit.authorUrl} target="_blank" rel="noopener noreferrer">
                 {article.imageCredit.author}
               </a>

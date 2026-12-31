@@ -5,15 +5,15 @@ seoDescription: 'Utiliser le levain en trop pour des crêpes fines et souples, f
 category: fermentation
 excerpt: 'Le levain qu''on retire à chaque rafraîchi fait des crêpes excellentes. Une nuit au frais, un goût plus profond, une pâte plus souple : ce que la fermentation change, et le piège du levain trop vieux.'
 formula: amidon → sucres → acide lactique + CO₂
-image: 'https://images.unsplash.com/photo-1656057205408-4a0a62cf2dfb?auto=format&fit=crop&w=1600&q=80'
-imageAlt: Crêpes pliées avec du yaourt et des fraises, vues de dessus
+image: '/images/crepes-au-levain.webp'
+imageAlt: "Bocal de levain bullé à côté d'un bol de pâte à crêpes fermentée et d'une pile de crêpes"
 imageCredit:
-  author: Svitlana
-  authorUrl: 'https://unsplash.com/photos/a-plate-of-food-0MuOPAOFjrc'
-  source: Unsplash
-  sourceUrl: 'https://unsplash.com/photos/a-plate-of-food-0MuOPAOFjrc'
-  license: licence Unsplash
-  licenseUrl: 'https://unsplash.com/license'
+  label: Image générée par IA
+  author: Higgsfield (Seedream 4.5)
+  authorUrl: 'https://higgsfield.ai'
+  source: illustration
+  sourceUrl: 'https://higgsfield.ai'
+  changes: ce n'est pas une photo de cette recette ni un résultat mesuré
 type: recette
 date: '2026-12-31'
 updated: '2026-12-31'

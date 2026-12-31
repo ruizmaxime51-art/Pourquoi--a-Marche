@@ -5,15 +5,15 @@ seoDescription: 'La pâte à crêpes classique pour une quinzaine de crêpes. Po
 category: cuisine
 excerpt: 'Farine, œufs, lait, beurre fondu. L''ordre de mélange qui évite les grumeaux, ce que le repos change vraiment, et pourquoi la première crêpe est toujours ratée.'
 formula: amidon + eau + chaleur → empois → crêpe souple
-image: 'https://images.unsplash.com/photo-1656057205408-4a0a62cf2dfb?auto=format&fit=crop&w=1600&q=80'
-imageAlt: Crêpes pliées avec du yaourt et des fraises, vues de dessus
+image: '/images/pate-a-crepes-chandeleur.webp'
+imageAlt: 'Pile de crêpes fines, une crêpe pliée au sucre et au citron, confiture, lait et œufs'
 imageCredit:
-  author: Svitlana
-  authorUrl: 'https://unsplash.com/photos/a-plate-of-food-0MuOPAOFjrc'
-  source: Unsplash
-  sourceUrl: 'https://unsplash.com/photos/a-plate-of-food-0MuOPAOFjrc'
-  license: licence Unsplash
-  licenseUrl: 'https://unsplash.com/license'
+  label: Image générée par IA
+  author: Higgsfield (Seedream 4.5)
+  authorUrl: 'https://higgsfield.ai'
+  source: illustration
+  sourceUrl: 'https://higgsfield.ai'
+  changes: ce n'est pas une photo de cette recette ni un résultat mesuré
 type: recette
 date: '2026-12-30'
 updated: '2026-12-30'

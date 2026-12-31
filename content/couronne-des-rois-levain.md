@@ -5,16 +5,15 @@ seoDescription: 'La couronne des rois du Sud, au levain naturel : fleur d''orang
 category: fermentation
 excerpt: 'Le gâteau des rois du Sud, levé au levain naturel. Pourquoi le sucre et le beurre freinent la fermentation, ce que change une nuit au froid, et les repères pour savoir quand l''enfourner.'
 formula: sucres → CO₂ + éthanol + acide lactique
-image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Brioche_des_Rois_dsc06781.jpg/1280px-Brioche_des_Rois_dsc06781.jpg'
-imageAlt: Couronne des rois briochée décorée de fruits confits
+image: '/images/couronne-des-rois-levain.webp'
+imageAlt: 'Couronne des rois briochée aux fruits confits et sucre perlé, une part coupée montrant la mie'
 imageCredit:
-  author: David Monniaux
-  authorUrl: 'https://commons.wikimedia.org/wiki/User:David.Monniaux'
-  source: Wikimedia Commons
-  sourceUrl: 'https://commons.wikimedia.org/wiki/File:Brioche_des_Rois_dsc06781.jpg'
-  license: licence CC BY-SA 3.0
-  licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.fr'
-  changes: photo d'une brioche des rois du commerce, qui illustre la forme et non cette recette au levain
+  label: Image générée par IA
+  author: Higgsfield (Seedream 4.5)
+  authorUrl: 'https://higgsfield.ai'
+  source: illustration
+  sourceUrl: 'https://higgsfield.ai'
+  changes: ce n'est pas une photo de cette recette ni un résultat mesuré
 type: recette
 date: '2026-12-31'
 updated: '2026-12-31'

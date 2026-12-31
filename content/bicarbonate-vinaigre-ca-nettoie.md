@@ -5,15 +5,15 @@ seoDescription: 'Le mélange bicarbonate + vinaigre mousse, mais que reste-t-il 
 category: entretien
 excerpt: 'Ça mousse, donc ça nettoie ? Pas vraiment. Ce que produit la réaction, combien de bicarbonate le vinaigre neutralise, et les rares cas où le mélange sert à quelque chose.'
 formula: NaHCO₃ + CH₃COOH → CH₃COONa + H₂O + CO₂
-image: 'https://images.unsplash.com/photo-1562245376-3f9dae9f0e73?auto=format&fit=crop&w=1600&q=80'
-imageAlt: Cuillère de poudre blanche posée sur un fond clair
+image: '/images/bicarbonate-vinaigre-ca-nettoie.webp'
+imageAlt: 'Vinaigre versé sur du bicarbonate dans un bol en verre, le mélange mousse'
 imageCredit:
-  author: Alexander Grey
-  authorUrl: 'https://unsplash.com/@sharonmccutcheon'
-  source: Unsplash
-  sourceUrl: 'https://unsplash.com/@sharonmccutcheon'
-  license: licence Unsplash
-  licenseUrl: 'https://unsplash.com/license'
+  label: Image générée par IA
+  author: Higgsfield (Seedream 4.5)
+  authorUrl: 'https://higgsfield.ai'
+  source: illustration
+  sourceUrl: 'https://higgsfield.ai'
+  changes: ce n'est pas une photo de cette recette ni un résultat mesuré
 type: guide
 date: '2026-12-30'
 updated: '2026-12-30'
